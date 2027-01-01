@@ -1,0 +1,5 @@
+event,UTC_day,client,page,generic_title,query_names_only,HTTP,fields,account_match
+1,2026-12-18,Desktop,/new,New session - Claude,,200,78,True
+2,2026-12-30,Brave,/new,New session - Claude,,200,78,True
+3,2026-12-30,Brave,/upgrade,Upgrade - Claude,,200,78,True
+4,2026-12-30,Brave,/chats,Chats - Claude,of tab view,200,78,True
